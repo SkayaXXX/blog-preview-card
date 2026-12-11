@@ -1,0 +1,126 @@
+:root {
+  --bg-main: hsl(47, 88%, 63%);
+  --bg-card: hsl(0, 0%, 100%);
+  --text-secondary: hsl(0, 0%, 42%);
+  --text-primary: hsl(0, 0%, 7%);
+  --font-main: "Figtree", sans-serif;
+  --my-link: hsl(241, 100%, 50%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-main);
+  min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-inline: 1.5rem;
+}
+
+main {
+  margin-block: auto;
+}
+
+.card {
+  max-inline-size: 24rem;
+  border: 1px solid var(--text-primary);
+  border-radius: 1.25rem;
+  box-shadow: 8px 8px 0 var(--text-primary);
+  padding: 1.5rem;
+  background-color: var(--bg-card);
+}
+
+.card-image {
+  inline-size: 100%;
+  border-radius: 0.625rem;
+  display: block;
+  margin-block-end: 1.5rem;
+}
+
+.card-tag {
+  color: var(--text-primary);
+  background-color: var(--bg-main);
+  font-size: clamp(0.75rem, calc(0.68rem + 0.3vw), 0.875rem);
+  font-weight: 800;
+  border-radius: 0.25rem;
+  padding-block: 0.25rem;
+  padding-inline: 0.75rem;
+  inline-size: fit-content;
+  margin-block-end: 0.75rem;
+  line-height: 1.5;
+}
+
+.card-date {
+  color: var(--text-primary);
+  font-size: clamp(0.75rem, calc(0.68rem + 0.3vw), 0.875rem);
+  font-weight: 500;
+  margin-block-end: 0.75rem;
+  line-height: 1.5;
+}
+
+.card-title {
+  font-size: clamp(1.25rem, calc(1.13rem + 0.5vw), 1.5rem);
+  font-weight: 800;
+  margin-block-end: 0.75rem;
+  line-height: 1.5;
+}
+
+.card-title a {
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.card-title a:hover,
+.card-title a:focus-visible {
+  color: var(--bg-main);
+}
+
+.card-description {
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: clamp(0.875rem, calc(0.83rem + 0.2vw), 1rem);
+  margin-block-end: 1.5rem;
+  line-height: 1.5;
+}
+
+.card-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card-avatar {
+  max-inline-size: 2rem;
+  display: block;
+}
+
+.card-author-name {
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.attribution {
+  font-size: 0.75rem;
+  text-align: center;
+  padding-block-end: 1rem;
+}
+
+.attribution a {
+  color: var(--my-link);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-title a {
+    transition: none;
+  }
+}
