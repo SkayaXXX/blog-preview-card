@@ -115,7 +115,7 @@ main {
   padding-block-end: 1rem;
 }
 
-.attribution a {
+.attribution-link {
   color: var(--my-link);
 }
 
